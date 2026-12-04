@@ -6378,7 +6378,7 @@
         "mounts": 1
       }
     ],
-    "augments": ["Greatsword", "Lance"],
+    "augments": ["Operator's Spectacles", "Greatsword", "Lance"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
     "roles": ["DmgDealer", "TopDmg"],
@@ -11048,7 +11048,7 @@
         "mounts": 1
       }
     ],
-    "augments": ["Bowgun", "Officer's Sword"],
+    "augments": ["No Elegance Without Tea", "Bowgun", "Officer's Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
     "roles": ["DmgDealer", "TopDmg"],
@@ -19397,7 +19397,7 @@
         "mounts": 1
       }
     ],
-    "augments": ["Bowgun", "Officer's Sword"],
+    "augments": ["Aratama Fox Mask", "Bowgun", "Officer's Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
     "roles": ["FlagPref", "FlagReq", "DmgDealer", "TopDmg"],
@@ -21363,7 +21363,7 @@
         "mounts": 1
       }
     ],
-    "augments": ["Kunai", "Dagger"],
+    "augments": ["Open Ocean Hunter", "Kunai", "Dagger"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
     "roles": ["Meh"],
@@ -23897,7 +23897,7 @@
         "mounts": 1
       }
     ],
-    "augments": ["Greatsword", "Lance"],
+    "augments": ["Counselor's Shades", "Greatsword", "Lance"],
     "samEval": "Bremerton is a mob-tank oriented CA with great stats and skills. Her bulk is good enough to mob-tank most content due to her self-buffs. Her personal damage is also good due to her Skill 1 as well. Overall, she is a great ship.",
     "fastLoad": null,
     "roles": ["DmgDealer", "TopDmg"],
