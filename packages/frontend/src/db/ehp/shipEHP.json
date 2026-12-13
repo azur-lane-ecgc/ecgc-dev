@@ -1,18 +1,4 @@
 {
-  "22": [
-    {
-      "name": "22",
-      "totalEHP": "60.24%",
-      "std": "25.51%"
-    }
-  ],
-  "33": [
-    {
-      "name": "33",
-      "totalEHP": "60.98%",
-      "std": "26.30%"
-    }
-  ],
   "Napoli": [
     {
       "name": "Napoli (with VV)",
@@ -23,6 +9,48 @@
       "name": "Napoli",
       "totalEHP": "163.34%",
       "std": "43.59%"
+    }
+  ],
+  "Ägir": [
+    {
+      "name": "Ägir (AP) (VH) (Fate)",
+      "totalEHP": "169.53%",
+      "std": "43.06%"
+    },
+    {
+      "name": "Ägir (AP) (Fate)",
+      "totalEHP": "161.17%",
+      "std": "39.95%"
+    },
+    {
+      "name": "Ägir (AP) (VH)",
+      "totalEHP": "157.56%",
+      "std": "40.15%"
+    },
+    {
+      "name": "Ägir (AP)",
+      "totalEHP": "154.58%",
+      "std": "37.79%"
+    },
+    {
+      "name": "Ägir (HE) (VH) (Fate)",
+      "totalEHP": "144.10%",
+      "std": "34.62%"
+    },
+    {
+      "name": "Ägir (HE) (Fate)",
+      "totalEHP": "136.99%",
+      "std": "31.93%"
+    },
+    {
+      "name": "Ägir (HE) (VH)",
+      "totalEHP": "133.92%",
+      "std": "32.15%"
+    },
+    {
+      "name": "Ägir (HE)",
+      "totalEHP": "131.39%",
+      "std": "30.07%"
     }
   ],
   "Ning Hai": [
@@ -108,28 +136,6 @@
       "name": "Yat Sen",
       "totalEHP": "129.68%",
       "std": "64.55%"
-    }
-  ],
-  "Ägir": [
-    {
-      "name": "Ägir (AP) (VH)",
-      "totalEHP": "157.56%",
-      "std": "40.15%"
-    },
-    {
-      "name": "Ägir (AP)",
-      "totalEHP": "154.58%",
-      "std": "37.79%"
-    },
-    {
-      "name": "Ägir (HE) (VH)",
-      "totalEHP": "133.92%",
-      "std": "32.15%"
-    },
-    {
-      "name": "Ägir (HE)",
-      "totalEHP": "131.39%",
-      "std": "30.07%"
     }
   ],
   "Anchorage": [
@@ -521,6 +527,13 @@
       "std": "33.93%"
     }
   ],
+  "Molotov": [
+    {
+      "name": "Molotov",
+      "totalEHP": "114.45%",
+      "std": "33.66%"
+    }
+  ],
   "Jintsuu META": [
     {
       "name": "Jintsuu META",
@@ -787,6 +800,13 @@
       "name": "Haguro",
       "totalEHP": "107.32%",
       "std": "31.62%"
+    }
+  ],
+  "Mikari": [
+    {
+      "name": "Mikari",
+      "totalEHP": "107.19%",
+      "std": "32.42%"
     }
   ],
   "Cheshire": [
@@ -4386,6 +4406,13 @@
       "std": "18.30%"
     }
   ],
+  "3300.00%": [
+    {
+      "name": "3300.00%",
+      "totalEHP": "60.98%",
+      "std": "26.30%"
+    }
+  ],
   "Z20": [
     {
       "name": "Z20",
@@ -4462,6 +4489,13 @@
       "name": "Shiranui",
       "totalEHP": "56.79%",
       "std": "22.88%"
+    }
+  ],
+  "2200.00%": [
+    {
+      "name": "2200.00%",
+      "totalEHP": "60.24%",
+      "std": "25.51%"
     }
   ],
   "Jersey": [
