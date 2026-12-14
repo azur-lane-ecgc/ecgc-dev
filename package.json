@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@astrojs/compiler-rs": "0.6.0",
-    "knip": "^6.55.0",
+    "knip": "^6.56.0",
     "lefthook": "^2.3.2",
     "oxfmt": "0.82.0",
     "oxlint": "^1.97.0"
