@@ -12,7 +12,7 @@
     "check": "bun check"
   },
   "dependencies": {
-    "agent-browser": "0.45.0"
+    "agent-browser": "0.45.1"
   },
   "devDependencies": {
     "@types/bun": "^1.4.5",

@@ -137,7 +137,11 @@ import { SamvaluationModals } from "./SamvaluationModals"
 
 <button
   id="evaluationScrollBtn"
-  onclick="document.getElementById('samvaluationModalScroll').scrollIntoView({ behavior: 'smooth' })"
+  onclick="
+    document
+      .getElementById('samvaluationModalScroll')
+      .scrollIntoView({ behavior: 'smooth' })
+  "
   class="fixed right-4 hidden rounded bg-pink-300 px-2 py-1 text-black shadow-lg transition-opacity duration-300"
   aria-label="Scroll to ship evaluations"
 >
