@@ -1,4 +1,18 @@
 {
+  "22": [
+    {
+      "name": "22",
+      "totalEHP": "60.24%",
+      "std": "25.51%"
+    }
+  ],
+  "33": [
+    {
+      "name": "33",
+      "totalEHP": "60.98%",
+      "std": "26.30%"
+    }
+  ],
   "Napoli": [
     {
       "name": "Napoli (with VV)",
@@ -232,6 +246,18 @@
       "name": "Guam",
       "totalEHP": "133.46%",
       "std": "27.68%"
+    }
+  ],
+  "Le Fantasque": [
+    {
+      "name": "Le Fantasque (Fantastic)",
+      "totalEHP": "144.84%",
+      "std": "58.76%"
+    },
+    {
+      "name": "Le Fantasque",
+      "totalEHP": "112.00%",
+      "std": "46.27%"
     }
   ],
   "Kronshtadt": [
@@ -980,6 +1006,13 @@
       "std": "30.22%"
     }
   ],
+  "Georges Leygues": [
+    {
+      "name": "Georges Leygues",
+      "totalEHP": "101.10%",
+      "std": "34.32%"
+    }
+  ],
   "Little Anchorage": [
     {
       "name": "Little Anchorage",
@@ -1218,13 +1251,6 @@
       "name": "Choukai",
       "totalEHP": "96.88%",
       "std": "31.86%"
-    }
-  ],
-  "Orage": [
-    {
-      "name": "Orage",
-      "totalEHP": "96.83%",
-      "std": "36.18%"
     }
   ],
   "Chang Wu": [
@@ -1707,6 +1733,13 @@
       "name": "Emden (CL Gun)",
       "totalEHP": "82.92%",
       "std": "26.85%"
+    }
+  ],
+  "Orage": [
+    {
+      "name": "Orage",
+      "totalEHP": "89.02%",
+      "std": "34.69%"
     }
   ],
   "L'Audacieux": [
@@ -2668,6 +2701,13 @@
       "std": "24.35%"
     }
   ],
+  "Cassard": [
+    {
+      "name": "Cassard",
+      "totalEHP": "77.07%",
+      "std": "31.04%"
+    }
+  ],
   "Tanikaze": [
     {
       "name": "Tanikaze (Retrofit) (Alone)",
@@ -3430,6 +3470,13 @@
       "name": "London",
       "totalEHP": "61.42%",
       "std": "18.19%"
+    }
+  ],
+  "Chevalier Paul": [
+    {
+      "name": "Chevalier Paul",
+      "totalEHP": "70.26%",
+      "std": "25.36%"
     }
   ],
   "Halsey Powell": [
@@ -4406,13 +4453,6 @@
       "std": "18.30%"
     }
   ],
-  "3300.00%": [
-    {
-      "name": "3300.00%",
-      "totalEHP": "60.98%",
-      "std": "26.30%"
-    }
-  ],
   "Z20": [
     {
       "name": "Z20",
@@ -4489,13 +4529,6 @@
       "name": "Shiranui",
       "totalEHP": "56.79%",
       "std": "22.88%"
-    }
-  ],
-  "2200.00%": [
-    {
-      "name": "2200.00%",
-      "totalEHP": "60.24%",
-      "std": "25.51%"
     }
   ],
   "Jersey": [
