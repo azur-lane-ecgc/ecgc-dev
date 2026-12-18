@@ -248,18 +248,6 @@
       "std": "27.68%"
     }
   ],
-  "Le Fantasque": [
-    {
-      "name": "Le Fantasque (Fantastic)",
-      "totalEHP": "144.84%",
-      "std": "58.76%"
-    },
-    {
-      "name": "Le Fantasque",
-      "totalEHP": "112.00%",
-      "std": "46.27%"
-    }
-  ],
   "Kronshtadt": [
     {
       "name": "Kronshtadt (VH)",
@@ -679,6 +667,13 @@
       "name": "Tohka Yatogami",
       "totalEHP": "112.16%",
       "std": "34.47%"
+    }
+  ],
+  "Le Fantasque": [
+    {
+      "name": "Le Fantasque",
+      "totalEHP": "112.00%",
+      "std": "46.27%"
     }
   ],
   "Chikuma": [
