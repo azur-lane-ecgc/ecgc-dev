@@ -753,14 +753,14 @@
     {
       "nameNote": "Base",
       "notes": "Requires KMS wolfpack.",
-      "hardarbiter": "D",
-      "cm": "D",
+      "hardarbiter": "C",
+      "cm": "C",
       "campaign": "C",
       "consistency": null,
       "fleetreq": -2,
       "flagreq": -2,
       "lightdmg": 1,
-      "mediumdmg": 1,
+      "mediumdmg": 2,
       "heavydmg": 2,
       "offensivebuff": null
     }

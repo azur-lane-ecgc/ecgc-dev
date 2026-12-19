@@ -949,7 +949,7 @@
   "Azuchi": [
     {
       "nameNote": "",
-      "notes": "One of the most broken ships in the game currently, Azuchi deals damage that is among the best, and she effectively permanently increases main fleet damage by 12%. And to add the cherry on top, she is one of the few BBs with salvo capacity +1, making her quicker to reload her main guns in practice compared to other BBs. While she may not be the absolute best choice for every specific niche or composition, her raw output is so immense that she consistently features in the top one to five meta comps for all relevant content. No other rainbow ship dominates quite like Lion and Azuchi do; they are absolute top-priority investments.",
+      "notes": "One of the most broken ships in the game currently, Azuchi deals damage that is among the best, and she effectively permanently increases main fleet damage by 12%. And to add the cherry on top, she is one of the few BBs with salvo capacity +1, making her quicker to reload her main guns in practice compared to other BBs. While she may not be the absolute best choice for every specific niche or composition, her raw output is so immense that she consistently features in the top one to five meta comps for all relevant content. No other rainbow ships dominate quite like Normandie, Lion, and Azuchi do; they are absolute top-priority investments.",
       "hardarbiter": "SS",
       "meta": "SS",
       "cm": "SS",
@@ -1662,6 +1662,35 @@
       "mediumdmg": 2676,
       "heavydmg": 2329,
       "aoedmg": 2,
+      "dmguptime": 1,
+      "offensivebuff": null,
+      "selfsurvival": null,
+      "aa": null,
+      "rammers": null,
+      "othermain": null,
+      "vgsurvival": null
+    }
+  ],
+  "Clemenceau META": [
+    {
+      "nameNote": "",
+      "notes": "As with other preloaded main fleet ships, her bossing damage isn't as high as the numbers imply due to fleet buff syncing.",
+      "hardarbiter": null,
+      "meta": null,
+      "cm": null,
+      "w14mob": null,
+      "w14boss": null,
+      "w15mob": null,
+      "w15boss": null,
+      "ex": "A",
+      "consistency": null,
+      "fleetreq": null,
+      "gearreq": null,
+      "flagreq": -3,
+      "lightdmg": 3450,
+      "mediumdmg": 4100,
+      "heavydmg": 3500,
+      "aoedmg": 4,
       "dmguptime": 1,
       "offensivebuff": null,
       "selfsurvival": null,
@@ -4906,7 +4935,7 @@
   "Lion": [
     {
       "nameNote": "",
-      "notes": "One of the most broken ships in the game currently, Lion deals damage that is among the best, and she applies a permanent 10% damage debuff to any enemy afflicted by her burn, which is also permanent. And to add the cherry on top, she is one of the few BBs with salvo capacity +1, making her quicker to reload her main guns in practice compared to other BBs. While she may not be the absolute best choice for every specific niche or composition, her raw output is so immense that she consistently features in the top one to five meta comps for all relevant content. No other rainbow ship dominates quite like Lion and Azuchi do; they are absolute top-priority investments.",
+      "notes": "One of the most broken ships in the game currently, Lion deals damage that is among the best, and she applies a permanent 10% damage debuff to any enemy afflicted by her burn, which is also permanent. And to add the cherry on top, she is one of the few BBs with salvo capacity +1, making her quicker to reload her main guns in practice compared to other BBs. While she may not be the absolute best choice for every specific niche or composition, her raw output is so immense that she consistently features in the top one to five meta comps for all relevant content. No other rainbow ships dominate quite like Normandie, Lion, and Azuchi do; they are absolute top-priority investments.",
       "hardarbiter": "SS",
       "meta": "SS",
       "cm": "SS",
@@ -5965,6 +5994,35 @@
       "aa": null,
       "rammers": null,
       "othermain": null,
+      "vgsurvival": null
+    }
+  ],
+  "Normandie": [
+    {
+      "nameNote": "",
+      "notes": "One of the most broken ships in the game currently, Normandie deals damage that is among the best, with better medium and worse light/heavy damage in an 80 second battle. In shorter battles, she is simply unparalleled in damage with her preloaded salvo and second free-loaded salvo. We can also compare her utility with Bismarck Drei because Normandie applies a slow or freeze in a wide area around the main boss when she fires. She also has salvo capacity +1, making her quicker to reload her main guns in practice compared to other BBs. While she may not be the absolute best choice for every specific niche or composition, her damage and fleet contribution mean that she consistently features in the top one to five meta comps for all relevant content. No other rainbow ships dominate quite like Normandie, Lion, and Azuchi do; they are absolute top-priority investments.",
+      "hardarbiter": "SS",
+      "meta": "SS",
+      "cm": "SS",
+      "w14mob": "SS",
+      "w14boss": "S",
+      "w15mob": "A",
+      "w15boss": "A",
+      "ex": "SSS",
+      "consistency": null,
+      "fleetreq": null,
+      "gearreq": null,
+      "flagreq": null,
+      "lightdmg": 4650,
+      "mediumdmg": 5650,
+      "heavydmg": 4350,
+      "aoedmg": 5,
+      "dmguptime": 1,
+      "offensivebuff": 2,
+      "selfsurvival": null,
+      "aa": null,
+      "rammers": null,
+      "othermain": 1,
       "vgsurvival": null
     }
   ],
