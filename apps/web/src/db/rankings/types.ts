@@ -3,8 +3,8 @@ interface BaseFleetRankingProps {
   nameNote?: string | null
 
   // Rank
-  hardarbiter: string
-  cm: string
+  hardarbiter: string | null
+  cm: string | null
 
   // Usage
   consistency?: number | null
@@ -21,12 +21,12 @@ interface BaseFleetRankingProps {
 /** Describes main fleet rankings, including empty area damage cells. */
 export interface MainFleetRankingProps extends BaseFleetRankingProps {
   // Rank
-  meta: string
-  w14mob: string
-  w14boss: string
-  w15mob: string
-  w15boss: string
-  ex: string
+  meta: string | null
+  w14mob: string | null
+  w14boss: string | null
+  w15mob: string | null
+  w15boss: string | null
+  ex: string | null
 
   // Usage
   flagreq?: number | null
@@ -46,12 +46,12 @@ export interface MainFleetRankingProps extends BaseFleetRankingProps {
 /** Describes vanguard fleet rankings, including empty area damage cells. */
 export interface VanguardFleetRankingProps extends BaseFleetRankingProps {
   // Rank
-  meta: string
-  w14mob: string
-  w14boss: string
-  w15mob: string
-  w15boss: string
-  ex: string
+  meta: string | null
+  w14mob: string | null
+  w14boss: string | null
+  w15mob: string | null
+  w15boss: string | null
+  ex: string | null
 
   // Offense
   aoedmg: number | null

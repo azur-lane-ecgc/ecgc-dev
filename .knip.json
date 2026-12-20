@@ -4,7 +4,6 @@
     "apps/web": {
       "entry": [
         "src/pages/**/*.astro",
-        "cloudflare.config.ts",
         "wrangler.config.ts"
       ],
       "project": ["**/*"]
