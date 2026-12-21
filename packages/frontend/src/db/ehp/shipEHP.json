@@ -508,6 +508,18 @@
       "std": "35.42%"
     }
   ],
+  "Le Terrible META": [
+    {
+      "name": "Le Terrible META (mobbing)",
+      "totalEHP": "116.57%",
+      "std": "47.59%"
+    },
+    {
+      "name": "Le Terrible META",
+      "totalEHP": "111.27%",
+      "std": "46.50%"
+    }
+  ],
   "Tallinn": [
     {
       "name": "Tallinn",
@@ -541,13 +553,6 @@
       "std": "33.93%"
     }
   ],
-  "Molotov": [
-    {
-      "name": "Molotov",
-      "totalEHP": "114.45%",
-      "std": "33.66%"
-    }
-  ],
   "Jintsuu META": [
     {
       "name": "Jintsuu META",
@@ -565,6 +570,13 @@
       "name": "Royal James (2 gear)",
       "totalEHP": "99.45%",
       "std": "28.84%"
+    }
+  ],
+  "Molotov": [
+    {
+      "name": "Molotov",
+      "totalEHP": "113.87%",
+      "std": "33.43%"
     }
   ],
   "Plymouth": [
@@ -672,8 +684,8 @@
   "Le Fantasque": [
     {
       "name": "Le Fantasque",
-      "totalEHP": "112.00%",
-      "std": "46.27%"
+      "totalEHP": "111.51%",
+      "std": "45.53%"
     }
   ],
   "Chikuma": [
@@ -1001,13 +1013,6 @@
       "std": "30.22%"
     }
   ],
-  "Georges Leygues": [
-    {
-      "name": "Georges Leygues",
-      "totalEHP": "101.10%",
-      "std": "34.32%"
-    }
-  ],
   "Little Anchorage": [
     {
       "name": "Little Anchorage",
@@ -1058,6 +1063,13 @@
       "name": "Momo Belia Deviluke",
       "totalEHP": "94.96%",
       "std": "28.80%"
+    }
+  ],
+  "Georges Leygues": [
+    {
+      "name": "Georges Leygues",
+      "totalEHP": "99.88%",
+      "std": "33.80%"
     }
   ],
   "Brennus": [
@@ -1880,6 +1892,18 @@
       "std": "24.55%"
     }
   ],
+  "St. Louis": [
+    {
+      "name": "St. Louis (Retrofit)",
+      "totalEHP": "86.37%",
+      "std": "27.27%"
+    },
+    {
+      "name": "St. Louis",
+      "totalEHP": "81.14%",
+      "std": "26.40%"
+    }
+  ],
   "Liverpool": [
     {
       "name": "Liverpool",
@@ -2468,6 +2492,13 @@
       "std": "28.86%"
     }
   ],
+  "Cassard": [
+    {
+      "name": "Cassard",
+      "totalEHP": "79.43%",
+      "std": "32.22%"
+    }
+  ],
   "Charybdis": [
     {
       "name": "Charybdis",
@@ -2663,13 +2694,6 @@
       "std": "31.39%"
     }
   ],
-  "St. Louis": [
-    {
-      "name": "St. Louis",
-      "totalEHP": "77.26%",
-      "std": "24.70%"
-    }
-  ],
   "Köln": [
     {
       "name": "Köln (Retrofit)",
@@ -2694,13 +2718,6 @@
       "name": "Magdeburg",
       "totalEHP": "77.11%",
       "std": "24.35%"
-    }
-  ],
-  "Cassard": [
-    {
-      "name": "Cassard",
-      "totalEHP": "77.07%",
-      "std": "31.04%"
     }
   ],
   "Tanikaze": [
@@ -2940,6 +2957,13 @@
       "name": "Jintsuu",
       "totalEHP": "55.75%",
       "std": "20.22%"
+    }
+  ],
+  "Chevalier Paul": [
+    {
+      "name": "Chevalier Paul",
+      "totalEHP": "74.98%",
+      "std": "27.62%"
     }
   ],
   "Bolzano": [
@@ -3465,13 +3489,6 @@
       "name": "London",
       "totalEHP": "61.42%",
       "std": "18.19%"
-    }
-  ],
-  "Chevalier Paul": [
-    {
-      "name": "Chevalier Paul",
-      "totalEHP": "70.26%",
-      "std": "25.36%"
     }
   ],
   "Halsey Powell": [
@@ -4164,6 +4181,13 @@
       "name": "Sims",
       "totalEHP": "56.67%",
       "std": "22.01%"
+    }
+  ],
+  "Kersaint META": [
+    {
+      "name": "Kersaint META",
+      "totalEHP": "64.00%",
+      "std": "26.22%"
     }
   ],
   "Kiyonami": [
