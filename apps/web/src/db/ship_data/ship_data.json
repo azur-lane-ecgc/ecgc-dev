@@ -2680,7 +2680,7 @@
     "augments": ["The General's Battlecoat", "Greatsword", "Lance"],
     "samEval": "Wichita is a damage-oriented CA with good stats and skills. Her personal damage is really high, especially for Elite/SR ships. However, her bulk is frail even with her Augment module. She also offers a FP buff to other CL/CA/CB in the fleet. Overall, she is a good ship.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg"],
+    "roles": ["DmgDealer"],
     "locations": {
       "events": [],
       "other": [
@@ -5763,7 +5763,7 @@
     "augments": ["Don't Throw Me Away", "Crossbow", "Sword"],
     "samEval": "Dido is a damage-oriented CL with great stats and great skills. Her personal damage is amazing when sortied with at least 1 other HMS ship, due to her AoA barrage being very strong and self-buffs. Her Skill 2 can buff Queen Elizabeth or Queen Elizabeth META, but this isn't required for her to be good. With her Augment, she herself can get those buffs and increased Main Gun CRIT Rate, but since her Main Gun damage is not that massive, it isn't necessary for her to be viable. Her Augment also drastically increases her AoA damage. Overall, she is a great ship.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "AA", "Meh"],
+    "roles": ["AA", "Meh"],
     "locations": {
       "events": [],
       "other": [
@@ -6381,7 +6381,7 @@
     "augments": ["Operator's Spectacles", "Greatsword", "Lance"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "Meh"],
+    "roles": ["DmgDealer", "TopDmg"],
     "locations": {
       "events": [],
       "other": [
@@ -6451,7 +6451,7 @@
     "augments": ["Greatsword", "Lance"],
     "samEval": "Shropshire (Retrofit) is a damage-oriented CA best used as a middle-position damage dealer. The retrofit improved her damage drastically, giving her a London Retrofit-esque slot 2 and a vanguard-wide support skill. However, her bulk still remains especially frail, which can be a concern on certain stages. Overall, she is a solid option; nothing special, but not bad either.",
     "fastLoad": null,
-    "roles": ["DmgDealer"],
+    "roles": ["DmgDealer", "Meh"],
     "locations": {
       "events": [],
       "other": [
@@ -10863,7 +10863,7 @@
     "augments": ["Ryuuki Full Moon", "Greatsword", "Lance"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "Meh"],
+    "roles": ["Meh"],
     "locations": {
       "events": [
         {
@@ -11044,7 +11044,7 @@
     "augments": ["No Elegance Without Tea", "Bowgun", "Officer's Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["Bad"],
+    "roles": ["DmgDealer", "Meh"],
     "locations": {
       "events": [
         {
@@ -13268,7 +13268,7 @@
     "augments": ["Greatsword", "Lance"],
     "samEval": "Blücher is a great tank-oriented CA. She has great damage output from her self-buffs, barrages, and ghost guns. She also has decent bulk from her stats and skills. Due to her damage absorption, she might not tank high-damage output bosses that well; this needs more testing. Overall, she is a very solid tank. Typical event SR.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "DefSupport", "Meh"],
+    "roles": ["DefSupport", "Meh"],
     "locations": {
       "events": [
         {
@@ -15906,7 +15906,7 @@
     "augments": ["Lucky Lou", "Crossbow", "Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg", "DefSupport"],
+    "roles": ["DmgDealer", "DefSupport"],
     "locations": {
       "events": [],
       "other": [],
@@ -17960,7 +17960,7 @@
     "augments": ["The Stage is Mine", "Dual Swords", "Hammer"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "Meh"],
+    "roles": ["Meh"],
     "locations": {
       "events": [
         {
@@ -19393,7 +19393,7 @@
     "augments": ["Aratama Fox Mask", "Bowgun", "Officer's Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["FlagPref", "FlagReq", "Bad"],
+    "roles": ["FlagPref", "FlagReq", "DmgDealer", "TopDmg", "Meh"],
     "locations": {
       "events": [
         {
@@ -23764,7 +23764,7 @@
     "augments": ["Rime Sword of the Great One", "Bowgun", "Officer's Sword"],
     "samEval": "Rossiya is a flagship-oriented BB with meh stats and skills. Her self-buff is only for the first 2 battles, which is not relevant when mobbing. Her barrage has high raw damage but a really bad pattern and average proc rate. Overall, she is a meh ship.",
     "fastLoad": null,
-    "roles": ["FlagPref", "DmgDealer", "Meh"],
+    "roles": ["FlagPref", "Meh"],
     "locations": {
       "events": [
         {
@@ -23886,7 +23886,7 @@
     "augments": ["Counselor's Shades", "Greatsword", "Lance"],
     "samEval": "Bremerton is a mob-tank oriented CA with great stats and skills. Her bulk is good enough to mob-tank most content due to her self-buffs. Her personal damage is also good due to her Skill 1 as well. Overall, she is a great ship.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "Meh"],
+    "roles": ["DmgDealer"],
     "locations": {
       "events": [
         {
@@ -27453,14 +27453,7 @@
       "quantity": 1,
       "conditional": "+40% per additional RN ship, max 80%"
     },
-    "roles": [
-      "DmgDealer",
-      "TopDmg",
-      "FastLoad",
-      "DefSupport",
-      "OffSupport",
-      "Meh"
-    ],
+    "roles": ["DmgDealer", "FastLoad", "DefSupport", "OffSupport", "Meh"],
     "locations": {
       "events": [
         {
@@ -28144,7 +28137,7 @@
     "augments": ["Scepter", "Hunting Bow"],
     "samEval": "Ticonderoga is a damage-oriented CV with great stats and skills. Her personal damage is pretty good due to 8 planes and an on-strike barrage that can inflict DoT. She also has great bulk with damage mitigation for her first few instances of damage taken, as well as a small shield for your Vanguard. Overall, she is a great ship.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "Meh"],
+    "roles": ["Meh"],
     "locations": {
       "events": [
         {
@@ -30187,7 +30180,7 @@
     "augments": ["Bowgun", "Officer's Sword"],
     "samEval": "Lützow is a flagship-oriented BC, with solid stats and an alright barrage. Has a meh debuff, and is otherwise very \"traditional.\" Overall, seems solid; nothing exceptional, but not awful. <b >No ghost AA gun, meaning she doesn't drag your fleet down in AA heavy worlds</b >.",
     "fastLoad": null,
-    "roles": ["FlagPref", "FlagReq", "Meh"],
+    "roles": ["FlagPref", "FlagReq", "Bad"],
     "locations": {
       "events": [
         {
@@ -30919,7 +30912,7 @@
     "augments": ["Dual Swords", "Hammer"],
     "samEval": "L'Indomptable is a solid DD with great FP and Main Gun Efficiency. Her Torpedo Stat and Torpedo Efficiency sucks, but her skills bring them back up to respectable levels. Skill 2 is practically useless in PvE (since if ships are almost dying something has gone wrong), and is mainly for stall memeing. Barrages are solid, and work great with AoA shot reduction. Solid DD, worthy of being an event SR.",
     "fastLoad": null,
-    "roles": ["Tank", "DefSupport", "Meh"],
+    "roles": ["Tank", "DefSupport"],
     "locations": {
       "events": [
         {
@@ -32205,7 +32198,7 @@
     "augments": ["Scepter", "Hunting Bow"],
     "samEval": "Theseus is a damage-oriented CV with great stats and skills. She has a full 8-plane CV loadout along with great plane efficiencies, giving her good damage. In addition, she also has multiple barrages, which give her good built-in damage stagger. She also buffs her own bulk, although in most cases those effects are not relevant. Typical event SSR, not amazing but not awful either.",
     "fastLoad": null,
-    "roles": ["DmgDealer"],
+    "roles": ["DmgDealer", "Meh"],
     "locations": {
       "events": [
         {
@@ -34593,7 +34586,7 @@
     "augments": ["Bowgun", "Officer's Sword"],
     "samEval": "Constellation is an off-flag oriented BC with great stats and skills. Her personal damage is very good due to an effective 100% proc chance barrage when equipped with a USS gear, as well as her self-buffs. Since most trash mobs are very slow, the buff to enemies with lower speed is nice, but trash mobs die quickly anyway so this buff's effectiveness is diminished. Overall, she is a great ship.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg", "Meh"],
+    "roles": ["DmgDealer", "Meh"],
     "locations": {
       "events": [
         {
@@ -34705,7 +34698,7 @@
     "augments": ["Greatsword", "Lance"],
     "samEval": "Louisville is a damage-oriented CA with good stats and meh skills. Her personal damage is alright due to MGM+1 CA guns, but only 60% chance for her skill barrage is not ideal. Her bulk is mediocre even when accounting for her Skill 1 shields. Overall, she is a meh ship; at best a sidegrade to more easily available options.",
     "fastLoad": null,
-    "roles": ["ASW", "Meh"],
+    "roles": ["Bad"],
     "locations": {
       "events": [
         {
@@ -40258,7 +40251,7 @@
     "augments": ["Bowgun", "Officer's Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg"],
+    "roles": ["DmgDealer", "TopDmg", "Meh"],
     "locations": {
       "events": [
         {
@@ -40660,7 +40653,7 @@
     "augments": ["Dual Swords", "Hammer"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "Meh"],
+    "roles": ["Meh"],
     "locations": {
       "events": [
         {
@@ -42508,7 +42501,7 @@
     "augments": ["Crossbow", "Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["Tank", "DmgDealer", "TopDmg", "DefSupport"],
+    "roles": ["Tank", "DmgDealer", "DefSupport"],
     "locations": {
       "events": [
         {
@@ -42564,7 +42557,7 @@
     "augments": ["Bowgun", "Officer's Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["FlagPref", "DmgDealer", "TopDmg", "DefSupport"],
+    "roles": ["FlagPref", "DmgDealer", "DefSupport", "Meh"],
     "locations": {
       "events": [
         {
@@ -42620,7 +42613,7 @@
     "augments": ["Bowgun", "Officer's Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg"],
+    "roles": ["Bad"],
     "locations": {
       "events": [
         {
@@ -42788,7 +42781,7 @@
     "augments": ["Crossbow", "Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg", "DefSupport"],
+    "roles": ["DmgDealer", "DefSupport"],
     "locations": {
       "events": [
         {
@@ -42844,7 +42837,7 @@
     "augments": ["Dual Swords", "Hammer"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg"],
+    "roles": ["DmgDealer", "Meh"],
     "locations": {
       "events": [
         {
@@ -42900,7 +42893,7 @@
     "augments": ["Dual Swords", "Hammer"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg", "DefSupport"],
+    "roles": ["DefSupport", "Meh"],
     "locations": {
       "events": [
         {
@@ -47864,7 +47857,7 @@
     "augments": ["Liliel's Rod", "Scepter", "Hunting Bow"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg", "DefSupport"],
+    "roles": ["DmgDealer", "DefSupport"],
     "locations": {
       "events": [
         {
@@ -47920,7 +47913,7 @@
     "augments": ["Miriella's Bow", "Crossbow", "Sword"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg"],
+    "roles": ["DmgDealer"],
     "locations": {
       "events": [
         {
@@ -48592,7 +48585,7 @@
     "augments": ["Holy Lance of Judgment", "Greatsword", "Lance"],
     "samEval": "Saint Louis is a mob-tank / damage-oriented CA with good stats and skills. Her bulk is good while her Skill 2 is up, but middling after. Her personal damage is good, with MGM+1 CA guns combined with her self-buffs when equipping an HE gun. You want to equip an HE gun to get the most value from her Skill 1. Overall, she is a good ship, but can be a sidegrade to other easily accessible options.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg"],
+    "roles": ["DmgDealer"],
     "locations": {
       "events": [],
       "other": [
@@ -49946,7 +49939,7 @@
     "augments": ["Dual Swords", "Hammer"],
     "samEval": "Felix Schultz is a mob-tank oriented DD with a great combination of damage and bulk. Her bulk is great due to her high HP, 30% Auxiliary stat boosts, and her skills. Her damage is not to be scoffed at as well due to multiple barrages. Her Skill 1 grants her great Crit buffs, as well as frontloading her barrage. Her Skill 2 drastically adds to her bulk as it gives her +EVA Rate very consistently. She can be equipped with either the Quadruple 152mm or the Twin 150mm TbtsK C42T0 due to her self-buffs from equipping a CL gun. Overall, she is a great ship.",
     "fastLoad": null,
-    "roles": ["Tank", "SuperTank", "DmgDealer"],
+    "roles": ["Tank", "SuperTank"],
     "locations": {
       "events": [],
       "other": [
@@ -50975,7 +50968,7 @@
     "augments": ["Scepter", "Hunting Bow"],
     "samEval": "Hiryuu META is a damage-oriented CV with great stats and skills. Her per-strike damage is great due to multiple skill barrages, and her 8 plane loadout. Since the barrages are centered around her, she ideally prefers flagship position for maximum effectiveness, but is still fine off-flag, especially when you are using Flagship BBs. She ideally is sortied with IJN Equipment to trigger her self-buffs. Overall, she is a great ship.",
     "fastLoad": null,
-    "roles": ["FlagPref", "DmgDealer", "Meh"],
+    "roles": ["FlagPref", "Meh"],
     "locations": {
       "events": [],
       "other": [
@@ -54823,7 +54816,7 @@
     "augments": ["Dual Swords", "Hammer"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg"],
+    "roles": ["Bad"],
     "locations": {
       "events": [],
       "other": [
@@ -54879,7 +54872,7 @@
     "augments": ["Dual Swords", "Hammer"],
     "samEval": "N/A. Will get updated at a later time.",
     "fastLoad": null,
-    "roles": ["DmgDealer", "TopDmg"],
+    "roles": ["DmgDealer"],
     "locations": {
       "events": [],
       "other": [
