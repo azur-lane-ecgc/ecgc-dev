@@ -1,0 +1,21 @@
+{
+  "name": "image-downloader",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Downloads missing original Azur Lane ship icons through agent-browser",
+  "type": "module",
+  "module": "main.ts",
+  "scripts": {
+    "plan": "bun main.ts --plan",
+    "download": "bun main.ts --download",
+    "browser": "agent-browser install",
+    "check": "bun check"
+  },
+  "dependencies": {
+    "agent-browser": "0.45.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/node": "^26.6.12"
+  }
+}
